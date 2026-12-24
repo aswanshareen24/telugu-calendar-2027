@@ -1,0 +1,6 @@
+{
+  "name": "Telugu 2027",
+  "description": "Bilingual Telugu & English 2027 Calendar and Drik Panchangam with daily Tithi, Nakshatram, Rahu Kalam, festivals, muhurthams, rasiphalalu, and personal notes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
